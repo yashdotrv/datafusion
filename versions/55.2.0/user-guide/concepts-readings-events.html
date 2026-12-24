@@ -26,24 +26,24 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="../_static/theme_overrides.css?v=d08b24aa" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=18bd87630a240e9c25be"></script>
+  <script defer src="../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
     <script src="../_static/documentation_options.js?v=7e388a21"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'user-guide/concepts-readings-events';</script>
     <script>
-        DOCUMENTATION_OPTIONS.theme_version = '0.23.0';
+        DOCUMENTATION_OPTIONS.theme_version = '0.25.0';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = '/_static/versions.json';
         DOCUMENTATION_OPTIONS.theme_switcher_version_match = '55.2.0';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
@@ -107,7 +107,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -179,14 +179,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -206,7 +206,7 @@
   
 
   
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -220,7 +220,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -256,14 +256,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -454,7 +454,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">Concepts, Readings, Events</span></li>
@@ -495,7 +495,7 @@
 <section id="concepts-readings-events">
 <h1>Concepts, Readings, Events<a class="headerlink" href="#concepts-readings-events" title="Link to this heading">#</a></h1>
 <section id="background-concepts">
-<h2>🧭 Background Concepts<a class="headerlink" href="#background-concepts" title="Link to this heading">#</a></h2>
+<span id="-background-concepts"></span><h2>🧭 Background Concepts<a class="headerlink" href="#background-concepts" title="Link to this heading">#</a></h2>
 <ul class="simple">
 <li><p><strong>2024-06-13</strong>: <a class="reference external" href="https://dl.acm.org/doi/10.1145/3626246.3653368">2024 ACM SIGMOD International Conference on Management of Data: Apache Arrow DataFusion: A Fast, Embeddable, Modular Analytic Query Engine</a> - <a class="reference external" href="https://andrew.nerdnetworks.org/pdf/SIGMOD-2024-lamb.pdf">Download</a>, <a class="reference external" href="https://youtu.be/-DpKcPfnNms">Talk</a>, <a class="reference external" href="https://docs.google.com/presentation/d/1gqcxSNLGVwaqN0_yJtCbNm19-w5pqPuktII5_EDA6_k/edit#slide=id.p">Slides</a>, <a class="reference external" href="https://youtu.be/-DpKcPfnNms">Recording </a></p></li>
 <li><p><strong>2024-06-07</strong>: <a class="reference external" href="https://www.youtube.com/watch?v=-DpKcPfnNms&amp;t=5s">Video: SIGMOD 2024 Practice: Apache Arrow DataFusion A Fast, Embeddable, Modular Analytic Query Engine</a> - <a class="reference external" href="https://docs.google.com/presentation/d/1gqcxSNLGVwaqN0_yJtCbNm19-w5pqPuktII5_EDA6_k/edit#slide=id.p">Slides</a></p></li>
@@ -506,7 +506,7 @@
 </ul>
 </section>
 <section id="good-reads">
-<h2>✨ Good Reads<a class="headerlink" href="#good-reads" title="Link to this heading">#</a></h2>
+<span id="-good-reads"></span><h2>✨ Good Reads<a class="headerlink" href="#good-reads" title="Link to this heading">#</a></h2>
 <p>This is a list of DataFusion related blog posts, articles, and other resources. Please open a PR to add any new resources you create or find</p>
 <ul class="simple">
 <li><p><strong>2026-04-10</strong> <a class="reference external" href="https://thedataquarry.com/blog/datafusion-and-the-rise-of-deconstructed-data-systems/">Blog: DataFusion and the Rise of Deconstructed Data Systems</a></p></li>
@@ -587,7 +587,7 @@
 </ul>
 </section>
 <section id="release-notes-updates">
-<h2>📅 Release Notes &amp; Updates<a class="headerlink" href="#release-notes-updates" title="Link to this heading">#</a></h2>
+<span id="-release-notes--updates"></span><h2>📅 Release Notes &amp; Updates<a class="headerlink" href="#release-notes-updates" title="Link to this heading">#</a></h2>
 <ul class="simple">
 <li><p><strong>2026-04-02</strong> <a class="reference external" href="https://datafusion.apache.org/blog/2026/04/02/datafusion-53.0.0">Apache DataFusion 53.0.0 Released</a></p></li>
 <li><p><strong>2026-03-18</strong> <a class="reference external" href="https://datafusion.apache.org/blog/2026/03/18/datafusion-comet-0.14.0">Apache DataFusion Comet 0.14.0 Release</a></p></li>
@@ -614,7 +614,7 @@
 </section>
 </section>
 <section id="community-showcase">
-<h1>🎥 Community Showcase<a class="headerlink" href="#community-showcase" title="Link to this heading">#</a></h1>
+<span id="-community-showcase"></span><h1>🎥 Community Showcase<a class="headerlink" href="#community-showcase" title="Link to this heading">#</a></h1>
 <p>The <a class="reference external" href="https://github.com/apache/datafusion/issues/22963">DataFusion Community Showcase</a> is a
 regular virtual event where community members share what they are building with DataFusion.</p>
 <ul class="simple">
@@ -624,7 +624,7 @@ regular virtual event where community members share what they are building with 
 </ul>
 </section>
 <section id="community-events">
-<h1>🌎 Community Events<a class="headerlink" href="#community-events" title="Link to this heading">#</a></h1>
+<span id="-community-events"></span><h1>🌎 Community Events<a class="headerlink" href="#community-events" title="Link to this heading">#</a></h1>
 <ul class="simple">
 <li><p><strong>2026-09-03</strong> <a class="reference external" href="https://github.com/apache/datafusion/discussions/21541">Boston Apache DataFusion Meetup</a> - <a class="reference external" href="https://luma.com/yexgqifv">RSVP</a></p></li>
 <li><p><strong>2026-07-22</strong> <a class="reference external" href="https://github.com/apache/datafusion/discussions/18428">Denver Apache DataFusion Meetup</a> - <a class="reference external" href="https://luma.com/jsu6faie">RSVP</a></p></li>
@@ -684,7 +684,7 @@ regular virtual event where community members share what they are building with 
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
@@ -746,8 +746,8 @@ regular virtual event where community members share what they are building with 
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
 
 <!-- Based on pydata_sphinx_theme/footer.html -->
 <footer class="footer mt-5 mt-md-0">
